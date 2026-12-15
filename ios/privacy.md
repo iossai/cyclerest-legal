@@ -21,7 +21,7 @@ upload of your sleep data.
 | Sleep scores, cycle length, sleep-need and debt figures | Calculated on your device from the above | On your device only |
 | Alarms you create | You | On your device only |
 | Supplement reminder settings and intake log | You | On your device only |
-| Approximate location | Your device, only if you enable sunrise alignment | Used in memory to calculate sunrise, then discarded — never stored or transmitted |
+| Approximate location | Your device, only if you tap "Use my location" during setup or enable sunrise alignment | Used in memory to calculate local sunset and sunrise times, then discarded — never stored or transmitted |
 
 Deleting Shio deletes all of it.
 
@@ -34,9 +34,13 @@ Data Access & Devices; Shio keeps working without it, minus the dashboard.
 
 ## Location
 
-If you choose to align your wake time with sunrise, Shio asks for location while the
-app is in use. The coordinates are used on your device to calculate local sunrise and are
-not stored, logged, or sent anywhere.
+Shio asks for approximate location, while the app is in use, in two optional places:
+
+- During setup, if you tap "Use my location" to see tonight's local sunset and first light.
+- If you choose to align your wake time with sunrise.
+
+In both cases the coordinates are used on your device to calculate those times and are not
+stored, logged, or sent anywhere. You can skip both; Shio works without location.
 
 ## What we do not do
 
