@@ -4,7 +4,7 @@ title: Shio Privacy Policy
 
 # Privacy Policy for Shio
 
-**Last updated: 16 October 2026**
+**Last updated: 15 December 2026**
 
 Shio is a sleep-cycle alarm and sleep-quality app for iPhone. This policy explains what
 the app does with your data. The short version: your sleep data stays on your iPhone.
